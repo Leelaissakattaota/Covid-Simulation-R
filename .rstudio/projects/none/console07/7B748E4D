@@ -1,0 +1,32 @@
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git init
+Initialized empty Git repository in /home/rstudio/.git/
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git add "Covid Lateral Flow.R" "R Simmer Functions.R" "Covid Testing Process Map.png" [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K"
+n project with flow time analysis"]0;/home/rstudiorstudio@aabee1a49a2c:~$ git commit -m "Complete Covid-19 simulation project with flow time analysis"
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'rstudio@aabee1a49a2c.(none)')
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.email "attotaleelaissak@gmail.com"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.name "Leela Issak Attota"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git commit -m "Complete Covid-19 simulation project with flow time analysis"
+[master (root-commit) 20c5c7f] Complete Covid-19 simulation project with flow time analysis
+ 3 files changed, 493 insertions(+)
+ create mode 100755 Covid Lateral Flow.R
+ create mode 100755 Covid Testing Process Map.png
+ create mode 100755 R Simmer Functions.R
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git remote add origin https://github.com/Leelaissakattaota/Covid-Simulation-R.git
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git branch -M main
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git push -u origin main
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Leelaissakattaota/Covid-Simulation-R.git/'
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.email "attotaleelaissak@gmail.com"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.name "Leela Issak Attota"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git add .

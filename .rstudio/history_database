@@ -1,0 +1,373 @@
+1771993929637:source("R Simmer Functions.R")
+1771993974998:# COVID-19 Lateral Flow Testing Process & Layout
+1771993975035:browseURL("https://pasteboard.co/JWYtAbs.png")
+1771994453715:# How Statistical Variables Work In R
+1771994453749:rexp(5, 1/3)
+1771994455458:mean(rexp(1000, 1/3))
+1771994458456:hist(rexp(1000, 1/3))
+1771994599980:rnorm(5, 0, 1)
+1771994639828:hist(rnorm(500, 0, 1))
+1771995045730:# A. Define Process Trajectory
+1771995045768:t = trajectory() %>%
+1771995045836:# Registration Step
+1771995045874:seize("Registrar", 1) %>%
+1771995045912:timeout(RegTime) %>%
+1771995045948:release("Registrar",1) %>%
+1771995046019:# Pickup Test Kit
+1771995046055:seize("Test Staff", 1) %>%
+1771995046091:timeout(0.5) %>%
+1771995046127:release("Test Staff", 1) %>%
+1771995046193:# Take Swab, Return Swab & Clean Bay Steps
+1771995046232:seize("Bay", 1) %>%
+1771995046270:timeout(SwabTime) %>%
+1771995046307:timeout(0.5) %>%
+1771995046343:timeout(CleanTime) %>%
+1771995046377:release("Bay",1)
+1771996517235:Trajectory
+1771996517299:t = trajectory() %>%
+1771996517365:# Registration Step
+1771996517406:seize("Registrar", 1) %>%
+1771996517442:timeout(RegTime) %>%
+1771996517477:release("Registrar",1) %>%
+1771996517546:# Pickup Test Kit
+1771996517587:seize("Test Staff", 1) %>%
+1771996517625:timeout(0.5) %>%
+1771996517663:release("Test Staff", 1) %>%
+1771996517733:# Take Swab, Return Swab & Clean Bay Steps
+1771996517771:seize("Bay", 1) %>%
+1771996517808:timeout(SwabTime) %>%
+1771996517845:timeout(0.5) %>%
+1771996517883:timeout(CleanTime) %>%
+1771996517923:release("Bay",1)
+1771997488125:# Print & Plot Trajectory
+1771997488169:print(t)
+1771997494084:plot(t, verbose = TRUE)
+1771997687103:# A. Define Process Trajectory
+1771997687140:t = trajectory() %>%
+1771997687214:# Registration Step
+1771997687260:seize("Registrar", 1) %>%
+1771997687295:timeout(RegTime) %>%
+1771997687330:release("Registrar",1) %>%
+1771997687397:# Pickup Test Kit
+1771997687435:seize("Test Staff", 1) %>%
+1771997687471:timeout(0.5) %>%
+1771997687506:release("Test Staff", 1) %>%
+1771997687570:# Take Swab, Return Swab & Clean Bay Steps
+1771997687606:seize("Bay", 1) %>%
+1771997687639:timeout(SwabTime) %>%
+1771997687673:timeout(0.5) %>%
+1771997687708:timeout(CleanTime) %>%
+1771997687744:release("Bay",1)
+1771997803769:source("R Simmer Functions.R")
+1771997825942:Arrival = function() {return(rexp(1, 1/2.5))}          # Inter Arrival Time - Exponential Distribution
+1771997825976:RegTime = function() {return(runif(1, 0.5, 1.5))}      # Registration Time - Uniform Distribution
+1771997826013:SwabTime = function() {return(rnorm(1, 2, 1/3))}       # Swab Taking Time - Normal Distribution
+1771997826050:CleanTime = function() {return(rnorm(1, 2, 0.33))}     # Bay Cleaning Time - Normal Distribution
+1771997826087:TestTime = function() {return(rnorm(1, 1.5, 0.25))}    # Test Process Time - Normal Distribution
+1771997826122:SimTime = 240
+1771997847910:rexp(5, 1/3)
+1771997847947:mean(rexp(1000, 1/3))
+1771997847983:hist(rexp(1000, 1/3))
+1771997848028:help(rexp)
+1771997858157:rnorm(5, 0, 1)
+1771997858820:hist(rnorm(500, 0, 1))
+1771997905064:# A. Define Process Trajectory
+1771997905102:t = trajectory() %>%
+1771997905167:# Registration Step
+1771997905206:seize("Registrar", 1) %>%
+1771997905245:timeout(RegTime) %>%
+1771997905283:release("Registrar",1) %>%
+1771997905352:# Pickup Test Kit
+1771997905388:seize("Test Staff", 1) %>%
+1771997905422:timeout(0.5) %>%
+1771997905458:release("Test Staff", 1) %>%
+1771997905524:# Take Swab, Return Swab & Clean Bay Steps
+1771997905561:seize("Bay", 1) %>%
+1771997905595:timeout(SwabTime) %>%
+1771997905629:timeout(0.5) %>%
+1771997905664:timeout(CleanTime) %>%
+1771997905703:release("Bay",1)
+1771997910202:# Print & Plot Trajectory
+1771997910241:print(t)
+1771997915495:plot(t, verbose = TRUE)
+1771998661280:# Create Simulation Environment
+1771998661325:env <- simmer()
+1771998674851:# Define Resources
+1771998674887:env %>% add_resource("Registrar", 1)
+1771998674924:env %>% add_resource("Bay", 4)
+1771998674962:env %>% add_resource("Test Staff", 1)
+1771998691900:env %>% add_generator("Student", t, Arrival)
+1771998799589:t <- trajectory() %>%
+1771998799667:# Registration Step
+1771998799715:seize("Registrar", 1) %>%
+1771998799774:timeout(RegTime) %>%
+1771998799819:release("Registrar", 1) %>%
+1771998799892:# Pickup Test Kit
+1771998799932:seize("Test Staff", 1) %>%
+1771998799971:timeout(0.5) %>%
+1771998800009:release("Test Staff", 1) %>%
+1771998800078:# Take Swab, Return Swab & Clean Bay steps
+1771998800114:seize("Bay", 1) %>%
+1771998800155:timeout(SwabTime) %>%
+1771998800190:seize("Test Staff", 1) %>%     # code added
+1771998800227:timeout(0.5) %>%
+1771998800264:release("Test Staff", 1) %>%   # code added
+1771998800305:timeout(CleanTime) %>%
+1771998800343:release("Bay", 1)
+1771998800410:plot(t, verbose = TRUE)
+1771999004966:# C. Run Simulation
+1771999005001:env %>% run(until = SimTime)
+1771999023027:# D. Store Results
+1771999023064:resources = get_mon_resources(env)
+1771999023103:arrivals = get_mon_arrivals(env, per_resource = TRUE)
+1771999039123:# Display Arrivals Table
+1771999039164:head(arrivals)
+1771999047739:# Display path of single individual
+1771999047778:subset(arrivals, name == "Student8")
+1771999135127:arrivals = get_mon_arrivals(env, per_resource = FALSE)
+1771999169360:head(arrivals)
+1771999212356:hist(arrivals$end_time - arrivals$start_time)
+1771999360488:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1771999360518:ArrivalsPlot(env)
+1771999407201:# Plot Utilisation Chart
+1771999407231:plot(resources, metric = "utilization", c("Registrar", "Test Staff", "Bay") )
+1771999443563:# Plot Usage Chart (Average)
+1771999443596:plot(resources, metric = "usage", "Registrar")
+1771999481144:# Plot Usage Chart (Instantaneous)
+1771999481172:plot(resources, metric = "usage", "Registrar", items = "server", steps = TRUE)
+1771999612767:plot(resources, metric = "usage", "Bay", items = "server", steps = TRUE)
+1771999674119:# Reset Simulation
+1771999674148:reset(env)
+1771999707419:t1 = trajectory() %>%
+1771999707473:# Registration Step
+1771999707508:visit("Registrar", RegTime, 1) %>%
+1771999707564:# Pickup Test Kit
+1771999707598:visit("Test Staff", 0.5, 1) %>%
+1771999707655:# Take Swab (Note - Bay Not Released)
+1771999707684:seize("Bay", 1) %>%
+1771999707715:timeout(SwabTime) %>%
+1771999707771:# Return Swab
+1771999707805:visit("Test Staff", 0.5, 1)
+1771999707865:# Here the path splits into parallel routes
+1771999707919:t2 = trajectory() %>%
+1771999707976:# Clean Bay
+1771999708005:timeout(CleanTime) %>%
+1771999708062:# Release Bay (seized in t1)
+1771999708092:release("Bay",1)
+1771999708146:t3 = trajectory() %>%
+1771999708178:# Perform Test
+1771999708207:visit("Test Staff", TestTime, 1)
+1771999708289:# Join Trajectories
+1771999708320:t = trajectory() %>%
+1771999708373:# path before the split
+1771999708403:join(t1) %>%
+1771999708457:# split into parallel paths t2, t3
+1771999708488:clone(n = 2, t2, t3) %>%
+1771999708544:# join parallel paths
+1771999708574:synchronize(wait = TRUE
+1771999714063:print(t)
+1771999724304:print(t)
+1771999724336:plot(t, verbose = TRUE)
+1771999806547:env <- simmer() %>%
+1771999806580:add_resource("Registrar", 1)  %>%
+1771999806610:add_resource("Bay", 4)   %>%
+1771999806638:add_resource("Test Staff", 1) %>%
+1771999806667:add_generator("Student", t, Arrival)
+1771999810264:# Run Simulation
+1771999810295:env %>% run(until = SimTime)
+1771999815428:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1771999815460:ArrivalsPlot(env)
+1771999856378:hist(arrivals2$activity_time)
+1771999856406:head(arrivals2)
+1771999862048:# Run Simulation
+1771999862078:env %>% run(until = SimTime)
+1771999862133:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1771999862163:ArrivalsPlot(env)
+1771999862259:# Store Results
+1771999862288:resources = get_mon_resources(env)
+1771999862456:arrivals = get_mon_arrivals(env, per_resource = TRUE)
+1771999862486:arrivals2 = get_mon_arrivals(env)
+1771999862516:subset(arrivals, name == "Student0")
+1771999862572:# Plot Utilisation Chart
+1771999862608:plot(resources, metric = "utilization", c("Registrar", "Test Staff", "Bay") )
+1771999863080:# Plot Flow Time
+1771999863108:plot(arrivals2, metric="flow_time")
+1771999865983:# Discuss Flow Time Results
+1771999866013:hist(arrivals2$activity_time)
+1771999866328:head(arrivals2)
+1771999872716:# Run Simulation
+1771999872746:env %>% run(until = SimTime)
+1771999872798:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1771999872828:ArrivalsPlot(env)
+1771999872951:# Store Results
+1771999872979:resources = get_mon_resources(env)
+1771999873150:arrivals = get_mon_arrivals(env, per_resource = TRUE)
+1771999873182:arrivals2 = get_mon_arrivals(env)
+1771999873212:subset(arrivals, name == "Student0")
+1771999873266:# Plot Utilisation Chart
+1771999873294:plot(resources, metric = "utilization", c("Registrar", "Test Staff", "Bay") )
+1771999873674:# Plot Flow Time
+1771999873701:plot(arrivals2, metric="flow_time")
+1771999874869:# Discuss Flow Time Results
+1771999874898:hist(arrivals2$activity_time)
+1771999875155:head(arrivals2)
+1771999995169:# Task 5 Exercise:
+1771999995199:#        Plot the Waiting Time of Arrivals
+1771999995228:#        Use metric = "waiting_time"
+1771999995255:plot(arrivals2, metric = "waiting_time")
+1772000033043:t1 = join(
+1772000033074:VisitStep("Enter", 0),           # Always use "Enter" step
+1772000033103:VisitStep("Register", RegTime, "Registrar", 1),
+1772000033133:VisitStep("Pick TestKit", 0.5, "Test Staff", 1),
+1772000033161:trajectory () %>% seize("Bay", 1),
+1772000033190:VisitStep("Take Swab", SwabTime),
+1772000033218:VisitStep("Return Swab", 0.5, "Test Staff", 1)
+1772000033246:)
+1772000048518:t1 = join(
+1772000048551:VisitStep("Enter", 0),           # Always use "Enter" step
+1772000048580:VisitStep("Register", RegTime, "Registrar", 1),
+1772000048610:VisitStep("Pick TestKit", 0.5, "Test Staff", 1),
+1772000048638:trajectory () %>% seize("Bay", 1),
+1772000048666:VisitStep("Take Swab", SwabTime),
+1772000048698:VisitStep("Return Swab", 0.5, "Test Staff", 1)
+1772000048728:)
+1772000048796:t2 = join(
+1772000048827:VisitStep("Clean Bay", CleanTime),
+1772000048856:trajectory () %>% release("Bay", 1)
+1772000048884:)
+1772000048940:t3 = VisitStep("Perform Test", TestTime, "Test Staff", 1)
+1772000049019:# Join Trajectories
+1772000049046:t = trajectory() %>%
+1772000049097:# path before the split
+1772000049125:join(t1) %>%
+1772000049175:# split into parallel paths t2, t3
+1772000049210:clone(n = 2, t2, t3) %>%
+1772000049268:# join parallel paths
+1772000049296:synchronize(wait = TRUE) %>%
+1772000061701:join(VisitStep("Exit", 0))         # Always use "Exit" step
+1772000061763:# ** Use "mon = 2" in add_generator function to log Activity Names **
+1772000061819:# Create Environment, Add Resources, Generator (Arrivals)
+1772000061850:env <- simmer() %>%
+1772000061878:add_resource("Registrar", 1)  %>%
+1772000061907:add_resource("Bay", 4)   %>%
+1772000061937:add_resource("Test Staff", 1) %>%
+1772000061967:add_generator("Student", t, Arrival, mon = 2) # mon = 2 to log attributes
+1772000062028:# Run Simulation
+1772000062057:env %>% run(until = SimTime)
+1772000062116:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1772000062145:ArrivalsPlot(env)
+1772000062263:# Store Results
+1772000062297:resources = get_mon_resources(env)
+1772000062452:arrivals = get_mon_arrivals(env, per_resource = TRUE)
+1772000062503:arrivals2 = get_mon_arrivals(env, per_resource = FALSE)
+1772000062568:# Plot Utilisation Chart
+1772000062599:plot(resources, metric = "utilization", c("Registrar", "Test Staff", "Bay") )
+1772000062972:# Plot Flow Time (Better Method Below)
+1772000063001:plot(arrivals, metric="flow_time")
+1772000063897:# Create Event Log With Activity Names
+1772000063925:eventlog = dcast(data.table(get_mon_attributes(env)),
+1772000063952:name + key ~ value, value.var = "time",
+1772000063980:fun.aggregate = sum)
+1772000064348:names(eventlog) = c("ID","Activity", "Arrival","Begin","Finish")
+1772000064381:eventlog = eventlog[order(Arrival)]
+1772000064410:print(eventlog)
+1772000064468:# Compare EventLog with 'arrivals' table
+1772000064503:eventlog[ID == "Student15"]
+1772000064538:subset(arrivals, name == "Student15")
+1772000064613:# Simulation Summary & Histogram
+1772000064640:SimSummary(eventlog)
+1772000065352:# Step Plot of Arrivals & Departures
+1772000065382:EventLogPlot(eventlog)
+1772000066165:# Dumbbell Plot of Arrivals & Departures
+1772000066194:# Also outputs FlowTime
+1772000066222:EventLogPlot2(eventlog)
+1772000066684:# Plot Flow Time
+1772000066711:plot(FlowTime, type = "l", col = "blue")
+1772000081059:t1 = join(
+1772000081088:VisitStep("Enter", 0),           # Always use "Enter" step
+1772000081117:VisitStep("Register", RegTime, "Registrar", 1),
+1772000081145:VisitStep("Pick TestKit", 0.5, "Test Staff", 1),
+1772000081172:trajectory () %>% seize("Bay", 1),
+1772000081200:VisitStep("Take Swab", SwabTime),
+1772000081228:VisitStep("Return Swab", 0.5, "Test Staff", 1)
+1772000081255:)
+1772000092142:reset(env)
+1772000099338:t1 = join(
+1772000099366:VisitStep("Enter", 0),           # Always use "Enter" step
+1772000099395:VisitStep("Register", RegTime, "Registrar", 1),
+1772000099424:VisitStep("Pick TestKit", 0.5, "Test Staff", 1),
+1772000099452:trajectory () %>% seize("Bay", 1),
+1772000099481:VisitStep("Take Swab", SwabTime),
+1772000099509:VisitStep("Return Swab", 0.5, "Test Staff", 1)
+1772000105640:t2 = join(
+1772000105669:VisitStep("Clean Bay", CleanTime),
+1772000105699:trajectory () %>% release("Bay", 1)
+1772000105728:)
+1772000105781:t3 = VisitStep("Perform Test", TestTime, "Test Staff", 1)
+1772000199458:t1 = join(
+1772000199488:VisitStep("Enter", 0),
+1772000199518:VisitStep("Register", RegTime, "Registrar", 1),
+1772000199547:VisitStep("Pick TestKit", 0.5, "Test Staff", 1),
+1772000199574:trajectory () %>% seize("Bay", 1),
+1772000199603:VisitStep("Take Swab", SwabTime),
+1772000199631:VisitStep("Return Swab", 0.5, "Test Staff", 1)
+1772000199660:) # Ensure this closing parenthesis is run
+1772000199732:# Parallel Path 1: Cleaning
+1772000199762:t2 = join(
+1772000199790:VisitStep("Clean Bay", CleanTime),
+1772000199819:trajectory () %>% release("Bay", 1)
+1772000199847:)
+1772000199900:# Parallel Path 2: Testing
+1772000199928:t3 = VisitStep("Perform Test", TestTime, "Test Staff", 1)
+1772000231254:# Join Trajectories
+1772000231283:t = trajectory() %>%
+1772000231334:# path before the split
+1772000231363:join(t1) %>%
+1772000231416:# split into parallel paths t2, t3
+1772000231444:clone(n = 2, t2, t3) %>%
+1772000231496:# join parallel paths
+1772000231524:synchronize(wait = TRUE) %>%
+1772000231581:join(VisitStep("Exit", 0))         # Always use "Exit" step
+1772000243053:env <- simmer() %>%
+1772000243083:add_resource("Registrar", 1)  %>%
+1772000243116:add_resource("Bay", 4)   %>%
+1772000243145:add_resource("Test Staff", 1) %>%
+1772000243174:add_generator("Student", t, Arrival, mon = 2) # mon = 2 to log attributes
+1772000250429:env %>% run(until = SimTime)
+1772000250495:# Plot Dumbbell Chart of Arrivals (Custom Function)
+1772000250522:ArrivalsPlot(env)
+1772000257402:resources = get_mon_resources(env)
+1772000257433:arrivals = get_mon_arrivals(env, per_resource = TRUE)
+1772000257462:arrivals2 = get_mon_arrivals(env, per_resource = FALSE)
+1772000265733:plot(resources, metric = "utilization", c("Registrar", "Test Staff", "Bay") )
+1772000273049:plot(arrivals, metric="flow_time")
+1772000281143:eventlog = dcast(data.table(get_mon_attributes(env)),
+1772000281176:name + key ~ value, value.var = "time",
+1772000281208:fun.aggregate = sum)
+1772000281247:names(eventlog) = c("ID","Activity", "Arrival","Begin","Finish")
+1772000281277:eventlog = eventlog[order(Arrival)]
+1772000281306:print(eventlog)
+1772000286961:eventlog[ID == "Student15"]
+1772000286993:subset(arrivals, name == "Student15")
+1772000287068:# Simulation Summary & Histogram
+1772000287097:SimSummary(eventlog)
+1772000320142:# Plot Flow Time
+1772000320170:plot(FlowTime, type = "l", col = "blue")
+1772000328105:SimSummary(eventlog)
+1772000328584:# Step Plot of Arrivals & Departures
+1772000328612:EventLogPlot(eventlog)
+1772000329389:# Dumbbell Plot of Arrivals & Departures
+1772000329419:# Also outputs FlowTime
+1772000329450:EventLogPlot2(eventlog)
+1772000335767:# Plot Flow Time
+1772000335796:plot(FlowTime, type = "l", col = "blue")
+1772000379762:# Dumbbell Plot of Arrivals & Departures
+1772000379817:# Also outputs FlowTime
+1772000379847:EventLogPlot2(eventlog)
+1772000384172:# Plot Flow Time
+1772000384200:plot(FlowTime, type = "l", col = "blue")
+1772000416698:FlowTime = EventLogPlot2(eventlog)
+1772000416863:# Now the plot command will work
+1772000416895:plot(FlowTime, type = "l", col = "blue")
+1772000440193:# Task 6 Exercise: Plot Histogram of Flow Time
+1772000440221:hist(FlowTime, col = "skyblue", main = "Distribution of Student Flow Times")
