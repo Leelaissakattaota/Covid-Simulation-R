@@ -30,3 +30,126 @@ fatal: Authentication failed for 'https://github.com/Leelaissakattaota/Covid-Sim
 ]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.email "attotaleelaissak@gmail.com"
 ]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.name "Leela Issak Attota"
 ]0;/home/rstudiorstudio@aabee1a49a2c:~$ git add .
+
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git commit -m "Complete Covid-19 simulation project with flow time analysis"
+[main 92e2c6b] Complete Covid-19 simulation project with flow time analysis
+ 110 files changed, 1003 insertions(+)
+ create mode 100644 .gitconfig
+ create mode 100755 .hidden
+ create mode 100755 .local/share/rstudio/rstudio-server.json
+ create mode 100644 .rstudio/addin_registry
+ create mode 100644 .rstudio/history_database
+ create mode 100644 .rstudio/monitored/lists/addins_mru
+ create mode 100644 .rstudio/monitored/lists/file_mru
+ create mode 100644 .rstudio/monitored/lists/help_history_links
+ create mode 100644 .rstudio/monitored/lists/plot_publish_mru
+ create mode 100644 .rstudio/monitored/lists/project_mru
+ create mode 100644 .rstudio/monitored/lists/user_dictionary
+ create mode 100644 .rstudio/notebooks/patch-chunk-names
+ create mode 100644 .rstudio/persistent-state
+ create mode 100644 .rstudio/projects/none/console07/7B748E4D
+ create mode 100644 .rstudio/projects/none/console07/7B748E4D.env
+ create mode 100644 .rstudio/projects/none/console07/INDEX001
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/0dedcf04-9be6-40aa-bbe6-38dec69f9d5b.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/0dedcf04-9be6-40aa-bbe6-38dec69f9d5b.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/16b9568e-97cc-4de6-988b-3917f76b1475.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/16b9568e-97cc-4de6-988b-3917f76b1475.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/17eac802-fb69-4657-a40a-173ea9f527c6.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/17eac802-fb69-4657-a40a-173ea9f527c6.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/1be212ab-686b-4a48-962c-14a7360920f8.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/1be212ab-686b-4a48-962c-14a7360920f8.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/1ff8c2aa-9617-4609-88e6-94c6008e3bf7.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/1ff8c2aa-9617-4609-88e6-94c6008e3bf7.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/20905719-b781-4e29-bc2e-b4f0f29a5211.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/20905719-b781-4e29-bc2e-b4f0f29a5211.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/24268803-987d-4640-a768-2d79abd7aa43.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/24268803-987d-4640-a768-2d79abd7aa43.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/2dba5765-393c-41af-b597-91df3c252633.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/2dba5765-393c-41af-b597-91df3c252633.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/3032d9a3-8c42-4e79-96cd-db139fb52d0b.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/3032d9a3-8c42-4e79-96cd-db139fb52d0b.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/3be55c7a-371a-4e91-aa7b-541df1dc290d.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/3be55c7a-371a-4e91-aa7b-541df1dc290d.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/427d6917-b757-451f-b5e3-95e40bc3a6d4.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/427d6917-b757-451f-b5e3-95e40bc3a6d4.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/44d6d9d4-fb3d-43f0-a1f1-0d2738588ef3.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/44d6d9d4-fb3d-43f0-a1f1-0d2738588ef3.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/611db20c-c766-4f39-890d-75bf18936ea2.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/611db20c-c766-4f39-890d-75bf18936ea2.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/647c1da9-3134-4fc8-8e10-08bfdb6cc90e.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/647c1da9-3134-4fc8-8e10-08bfdb6cc90e.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/69bd95ad-d323-4105-a337-e8caff95f147.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/69bd95ad-d323-4105-a337-e8caff95f147.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/6a4de45b-cbad-4323-863a-6207255233a1.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/6a4de45b-cbad-4323-863a-6207255233a1.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/73e82c28-241c-405c-84ba-d0c33f469c4f.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/73e82c28-241c-405c-84ba-d0c33f469c4f.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/75813ca2-6cc5-4354-b93b-b86cc3b36509.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/75813ca2-6cc5-4354-b93b-b86cc3b36509.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/7dfab41c-9d70-421a-ad6d-5e43f38077ed.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/7dfab41c-9d70-421a-ad6d-5e43f38077ed.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/7e818bc3-7558-45e1-8f5f-efd92f629b65.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/7e818bc3-7558-45e1-8f5f-efd92f629b65.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/864815ae-519a-41d3-b18f-c2c3f1f2c9ab.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/864815ae-519a-41d3-b18f-c2c3f1f2c9ab.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/93aaa1b9-eeb0-46e4-b3d3-66398d6a5afe.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/93aaa1b9-eeb0-46e4-b3d3-66398d6a5afe.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/97a78556-5941-48be-9fe9-127e5c2d7978.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/97a78556-5941-48be-9fe9-127e5c2d7978.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/99024c35-165e-40c1-8f08-5e379fde468a.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/99024c35-165e-40c1-8f08-5e379fde468a.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/9a6e4d40-8ae9-44c6-b294-3eb3123cab33.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/9a6e4d40-8ae9-44c6-b294-3eb3123cab33.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/a124b51b-5da6-4316-96d1-f78127888001.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/a124b51b-5da6-4316-96d1-f78127888001.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/aa8a915b-df2a-474d-a611-b86198e99d2d.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/aa8a915b-df2a-474d-a611-b86198e99d2d.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/b5894e8b-2941-40fd-8d71-a5b33c955f06.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/b5894e8b-2941-40fd-8d71-a5b33c955f06.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/b985bfe4-e59f-4b6d-9217-1ca76a882892.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/b985bfe4-e59f-4b6d-9217-1ca76a882892.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ba3ae211-8b29-4bc7-88f2-da99a13dbd33.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ba3ae211-8b29-4bc7-88f2-da99a13dbd33.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/c6ae1c33-3a80-4eb2-880b-b8e3415d1cbd.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/c6ae1c33-3a80-4eb2-880b-b8e3415d1cbd.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/d17e475d-938a-4a93-84bf-5dd994ca13f3.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/d17e475d-938a-4a93-84bf-5dd994ca13f3.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/d506b2ea-0fa2-4420-a0e1-5fc0a201f533.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/d506b2ea-0fa2-4420-a0e1-5fc0a201f533.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/db05dc51-1535-4e1a-93a9-5c049742a337.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/db05dc51-1535-4e1a-93a9-5c049742a337.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ddb4dcea-9d40-4a92-8353-4e5534c0cf6c.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ddb4dcea-9d40-4a92-8353-4e5534c0cf6c.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/efe13387-4657-4dc1-97f0-c88a9a51477b.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/efe13387-4657-4dc1-97f0-c88a9a51477b.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/fd92084f-bcbe-403e-9d45-35d400f2a749.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/fd92084f-bcbe-403e-9d45-35d400f2a749.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ff43a48a-a7b6-4ab8-aa69-506e002fcc9f.png
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/graphics-r3/ff43a48a-a7b6-4ab8-aa69-506e002fcc9f.snapshot
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/executing
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/initial
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/last-used
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/project
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/r-version
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/r-version-home
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/r-version-label
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/running
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/save_prompt_required
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/properites/working-dir
+ create mode 100644 .rstudio/sessions/active/session-ca5cafee/session-persistent-state
+ create mode 100644 .rstudio/sources/prop/19CB0C49
+ create mode 100644 .rstudio/sources/prop/INDEX
+ create mode 100644 .rstudio/sources/s-ca5cafee/C5C55835
+ create mode 100644 .rstudio/sources/s-ca5cafee/C5C55835-contents
+ create mode 100644 .rstudio/sources/s-ca5cafee/lock_file
+ create mode 100644 Rplot.png
+ create mode 100644 Rplot01.png
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git branch -M main
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git remote add origin https://github.com/Leelaissakattaota/Covid-Simulation-R.git
+fatal: remote origin already exists.
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git push -u origin main
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Leelaissakattaota/Covid-Simulation-R.git/'
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.email "attotaleelaissak@gmail.com"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git config --global user.name "Leela Issak Attota"
+]0;/home/rstudiorstudio@aabee1a49a2c:~$ git add .
